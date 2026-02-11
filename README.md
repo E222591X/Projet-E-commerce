@@ -1,69 +1,57 @@
+# E-POKECARD - Boutique E-Commerce (SAE 3.01)
 
+Bienvenue sur le dépôt de **E-POKECARD**, une application web e-commerce complète développée avec le framework **CodeIgniter 4**. Ce projet a été conçu pour répondre à des problématiques de gestion de catalogue, de paniers et de commandes dans un environnement industrialisé via **Docker**.
 
-# --- Projet SAE 3.01 - Boutique Pokémon (E-POKECARD)
+##  Stack Technique
+- **Backend :** PHP 8.4.12 (Framework CodeIgniter 4)
+- **Frontend :** HTML5, CSS3
+- **Base de données :** MySQL
+- **Infrastructure :** Docker / Podman (Conteneurisation complète)
 
-Bienvenue sur le dépôt de notre application E-Commerce développée avec **CodeIgniter 4** et **Docker/Podman**.
-
-###  Auteurs (Équipe 4)
-
-* Oriane DELGADO
-* Nhael GUILLARD
-* Clara RENARD
-* Ryan SEMAOUNE
-
----
-
-## --- Guide de Lancement Rapide (IUT & Personnel)
-
-Nous avons automatisé l'installation via des scripts shell pour simplifier le déploiement, que vous soyez sur les machines de l'IUT (Linux/Podman) ou sur une machine personnelle (Windows/Docker).
+##  Guide de Lancement Rapide
 
 ### 1. Récupération du projet
-
-Ouvrez un terminal et lancez les commandes suivantes :
-
 ```bash
-# 1. Cloner le dépôt
-git clone https://gitlab.univ-nantes.fr/pub/but/but2/sae/groupe4/eq_4_04_delgado-oriane_guillard-nhael_renard-clara_semaoune-ryan.git
-
-# 2. Entrer dans le dossier
-cd eq_4_04_delgado-oriane_guillard-nhael_renard-clara_semaoune-ryan
+git clone https://github.com/E222591X/Projet-E-commerce.git projet
+cd projet
 
 ```
 
 ### 2. Démarrage Automatisé
 
-Choisissez la méthode correspondant à votre environnement.
+Le projet est entièrement automatisé via des scripts shell pour simplifier le déploiement.
 
-#### Option A : Sur les machines de l'IUT (Linux / Podman)
-
-Nous avons préparé un script qui gère : le lancement des conteneurs, l'installation des dépendances (Composer), la configuration du `.env`, les permissions et l'initialisation de la Base de Données.
+**Sur Linux / Mac :**
 
 ```bash
-# 1. Donner les droits d'exécution au script
 chmod +x scripts/run_container.sh
-
-# 2. Lancer l'installation complète
 ./scripts/run_container.sh
 
 ```
 
-> **Note :** Le script vous demandera peut-être de confirmer l'utilisation de l'image `docker.io` ou du miroir local. À l'IUT, choisissez le miroir local si proposé, sinon `docker.io`.
-
-#### Option B : Sur Windows (Docker Desktop)
-
-Utilisez PowerShell pour lancer le script équivalent :
+**Sur Windows (Docker Desktop) :**
+Utilisez PowerShell :
 
 ```powershell
-# Exécuter le script d'installation Windows
 .\scripts\Windows\run_container.sh
 
 ```
 
 ---
 
-## --- Accès à l'application
+##  Points clés du projet
 
-Une fois le script terminé (message "--- Installation terminée !"), accédez aux services :
+* **Architecture MVC :** Séparation stricte de la logique métier, des données et de l'interface.
+* **Gestion de la donnée :** Implémentation d'un schéma relationnel SQL robuste.
+* **DevOps :** Automatisation de l'environnement de développement avec Docker.
+* **Autonomie :** Gestion du multilingue et des permissions d'accès.
 
-* **Boutique (Site Web) :** [http://localhost:8080](https://www.google.com/search?q=http://localhost:8080)
-* **Base de Données (PhpMyAdmin) :** [http://localhost:8081](https://www.google.com/search?q=http://localhost:8081)
+##  Équipe & Rôle
+
+Projet réalisé en équipe de 4. Mon rôle s'est concentré sur :
+
+- Le developpement des vues pour les page de paiement et page d'accueil
+- Le developpement des scripts pour automatiser le deploiement
+- Le developpement des controlleur pour la gestion de produit,gestion paiement
+- Le developpement des design pattern comme builder pattern,factory pattern (pour la creation d'un compte) et strategy pattern (pour la gestion de paiement)
+
